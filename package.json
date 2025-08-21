@@ -1,0 +1,11 @@
+{
+  "name": "root-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"cd server && node server.js\" \"cd nirmeetenterprise && npm start\"" 
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

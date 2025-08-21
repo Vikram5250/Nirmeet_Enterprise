@@ -1,0 +1,53 @@
+/* Reset defaults */
+.navbar a {
+    text-decoration: none;
+    color: #031120;
+    font-weight: bold;
+  }
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 10px 40px;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .navbar-left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    height: 50px;
+    margin-right: 10px;
+  }
+  
+  .company-name .title {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  .company-name .subtitle {
+    font-size: 14px;
+    color: #555;
+    margin-top: -5px;
+  }
+  
+  .navbar-center a {
+    margin: 0 15px;
+    font-size: 16px;
+  }
+  
+  .navbar-right .contact-btn {
+    background-color: #f4b25e;
+    padding: 10px 18px;
+    border-radius: 12px;
+    color: #031120;
+    font-weight: bold;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  }
+  
